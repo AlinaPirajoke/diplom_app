@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">Помогите найти</string>
+    <string name="not_yet_implemented">ОШИБКА</string>
+
+    <string name="field_name_mail">Почта</string>
+    <string name="field_name_name">Имя</string>
+    <string name="field_name_pass">Пароль</string>
+    <string name="field_name_pass_repeat">Повторите пароль</string>
+    <string name="field_name_picture_empty">Выберите изобржение профиля</string>
+    <string name="field_name_picture_filled">Ваше изобржение профиля</string>
+    <string name="field_name_title">Заголовок</string>
+    <string name="field_name_descr">Описание</string>
+    <string name="field_name_time">Введите время</string>
+    <string name="field_name_date">Введите дату</string>
+    <string name="field_name_reward">Добавьте награду (необязательно)</string>
+    <string name="field_name_location">Выберите адрес</string>
+    <string name="field_name_photo">Фото предмета</string>
+    <string name="field_name_tag">Выберите тему</string>
+    <string name="field_name_search">Поиск</string>
+    <string name="field_name_code">Введите код</string>
+
+    <string name="button_confirm">Подтвердить</string>
+    <string name="button_recall">Ответить</string>
+    <string name="button_create">Создать</string>
+    <string name="button_ok">Выбор</string>
+    <string name="button_cancel">Отмена</string>
+
+    <string name="text_greeting">Привет,</string>
+    <string name="text_title_register">Хочешь зарегистрироваться?</string>
+    <string name="text_already_have_an_account">У меня уже есть аккаунт!</string>
+    <string name="text_title_auth">Хочешь войти в аккаунт?</string>
+    <string name="text_go_to_registration">У меня пока нет аккаунта :(</string>
+    <string name="text_title_verification">Теперь нужно подтвердить почту</string>
+    <string name="text_caption_verification">Письмо с кодом было отправленно на указанный почтовый адрес</string>
+    <string name="text_caption_verification_go_back">Я хочу вернуться назад!</string>
+
+    <string name="text_title_profile">Ваш профиль</string>
+    <string name="text_user_announcement">Ваши объявления</string>
+
+    <string name="text_title_profile_foreign">Чей-то профиль</string>
+    <string name="text_user_announcement_foreign">Объявления пользователя</string>
+
+    <string name="text_title_chats">Ваши чаты</string>
+    <string name="text_title_create">Создание объявления</string>
+    <string name="text_title_lost">Объявления о пропажах</string>
+    <string name="text_title_found">Объявления о находках</string>
+    <string name="text_lost">Пропажа</string>
+    <string name="text_found">Находка</string>
+
+    <string name="text_label_reward">Награда за находку: %d</string>
+    <string name="text_label_no_reward">Пользователь не установил награду за находку</string>
+
+    <string name="text_label_go_to_announcement">Перейти к объявлению</string>
+    <string name="text_label_go_to_user">Перейти к пользователю</string>
+
+    <string name="text_tag_other">Другое</string>
+    <string name="text_tag_keys">Ключи</string>
+    <string name="text_tag_jewelry">Украшения</string>
+    <string name="text_tag_clothing">Одежда</string>
+    <string name="text_tag_docs">Документы</string>
+    <string name="text_tag_gadget">Гаджеты</string>
+
+    <string name="bottom_profile">Профиль</string>
+    <string name="bottom_lost">Потерянное</string>
+    <string name="bottom_found">Найденное</string>
+    <string name="bottom_chats">Чаты</string>
+
+    <string name="message_connection_error">Ошибка соединения</string>
+</resources>
